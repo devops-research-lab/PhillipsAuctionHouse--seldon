@@ -55,7 +55,7 @@
     "embla-carousel-wheel-gestures": "^8.0.1",
     "flatpickr": "^4.6.13",
     "html-react-parser": "^5.1.12",
-    "react-modal": "^3.16.1",
+    "react-modal": "^3.16.3",
     "react-transition-group": "^4.4.5",
     "react-zoom-pan-pinch": "^3.6.1",
     "usehooks-ts": "^3.1.0"
